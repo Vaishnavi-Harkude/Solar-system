@@ -1,0 +1,250 @@
+Sudeepthi Pentagon:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .ssystem{
+            height:900px;
+            /* width:400px; */
+            /* border: 2px solid black; */
+            background-image: url("https://t4.ftcdn.net/jpg/03/86/82/73/360_F_386827376_uWOOhKGk6A4UVL5imUBt20Bh8cmODqzx.jpg");
+            background-size: cover;
+           display: flex;
+           justify-content: space-evenly;
+           align-items: center;
+            /* animation: rotate linear infinite;  */
+        } 
+        .orbit1{
+            height:150px ;
+            width:150px;
+            border: 2px solid rgb(80, 64, 137); 
+            border-radius:50%;
+            position:absolute;
+            /* animation-duration: 5s; */
+            /* display: flex;
+            justify-content: space-evenly;
+            align-items: center; */
+            animation: rotating 6s linear 0s infinite normal;
+        }
+         .orbit2{
+            height:250px ;
+            width:250px;
+            border: 2px solid rgb(80, 64, 137);
+            border-radius:50%;
+            position:absolute;
+           
+            animation: rotating 8s linear 0s infinite normal;
+        } 
+        .orbit3{
+            height:350px ;
+            width:350px;
+            border: 2px solid rgb(80, 64, 137); 
+            border-radius:50%;
+            position: absolute;
+            /* animation-duration: 9s; */
+            animation: rotating 10s linear 0s infinite normal;
+        }
+        .orbit4{
+            height:450px ;
+            width:450px;
+            border: 2px solid rgb(80, 64, 137);
+            border-radius:50%;
+            position: absolute;
+            /* animation-duration: 11s; */
+            animation: rotating 12s linear 0s infinite normal;
+        }
+        .orbit5{
+            height:550px ;
+            width:550px;
+            border: 2px solid rgb(80, 64, 137);
+            border-radius:50%;
+              position: absolute;
+             animation: rotating 14s linear 0s infinite normal;
+        }
+        .orbit6{
+            height:650px ;
+            width:650px;
+            border: 2px solid rgb(80, 64, 137);
+            border-radius:50%;
+             position: absolute;
+             animation: rotating 16s linear 0s infinite normal;
+        }
+        .orbit7{
+            height:750px ;
+            width:750px;
+            border: 2px solid rgb(80, 64, 137);
+            border-radius:50%;
+             position: absolute;
+             animation: rotating 18s linear 0s infinite normal;
+        }
+        .orbit8{
+            height:850px ;
+            width:850px;
+            border: 2px solid rgb(80, 64, 137);
+            border-radius:50%;
+             position: absolute;
+             animation: rotating 20s linear 0s infinite normal;
+        }
+        .sun{
+            height: 80px;
+            width:80px;
+            /* border: 2px solid orange; */
+             border-radius: 70%;
+            background-image: url("https://static.vecteezy.com/system/resources/thumbnails/020/922/021/small_2x/isolated-realistic-sun-illustration-png.png");
+            background-size:contain;
+        }  
+        .mercury{
+            height: 40px;
+            width:40px;
+            /* border: 2px solid gray; */
+            border-radius: 50%;
+            position: relative;
+            top: 20%;
+            left: -20px;
+            background-image: url(" https://png.pngtree.com/png-clipart/20240416/original/pngtree-beautiful-planet-mercury-png-image_14861433.png");
+            background-size: contain;
+            animation: rotating 6s linear 0s infinite normal;
+
+}
+        .venus{
+            height: 45px;
+            width:45px;
+            /* border: 2px solid blue; */
+            border-radius: 50%;
+            position: relative;
+            top:40%;
+            left:-25px;
+            background-image: url("https://png.pngtree.com/png-clipart/20240903/original/pngtree-venus-planet-on-transparent-background-png-image_15928467.png ");
+            background-size:cover;
+            /* animation: rotate 5s ease-in 0s infinite normal; */
+            animation: rotating 8s linear 0s infinite normal;
+        }
+        .earth{
+            height: 45px;
+            width:45px;
+              /* border: 2px solid rgb(163, 163, 221); */
+            border-radius: 50%;
+            position: relative;
+            top:50%;
+            left: -25px;
+            /* background-image: url("https://png.pngtree.com/png-vector/20231203/ourmid/pngtree-earth-globe-3d-illustration-isolated-png-image_10876882.png"); */
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE5-zy2SFzU6fZLLp1rXKUPW0_cU1leXkJLw&s");
+            /* background-image: url("https://img.freepik.com/free-psd/earth-ball-planet-isolated_23-2151806121.jpg?semt=ais_incoming&w=740&q=80"); */
+            background-size: contain;
+            animation: rotating 10s linear 0s infinite normal;
+        }
+        .mars{
+            height: 45px;
+            width:45px;
+            /* border: 2px solid rgb(227, 172, 133); */
+            border-radius: 50%;
+            position: relative;
+            top:55%;
+            left: -25px;
+            background-image:url("https://pngimg.com/d/mars_planet_PNG7.png") ;
+            /* background-image: url("https://images.rawpixel.com/image_png_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L2pvYjcyMy0yMjUtcC5wbmc.png "); */
+            background-size: cover;
+            animation: rotating 12s linear 0s infinite normal;
+        }
+         .jupiter{
+            height: 45px;
+            width:45px;
+            /* border: 2px solid rgb(190, 209, 115); */
+            border-radius: 50%;
+            position: relative;
+            top:60%;
+            left: -15px;
+            background-image: url("https://png.pngtree.com/png-clipart/20240309/original/pngtree-beautiful-planet-jupiter-png-image_14549612.png");
+            background-size: contain;
+            animation: rotating 14s linear 0s infinite normal;
+        }
+        .saturn{
+            height: 50px;
+            width:50px;
+            /* border: 2px solid rgb(115, 209, 208); */
+            border-radius: 50%;
+            position: relative;
+            top:65%;
+            left: -5px;
+            background-image: url("https://png.pngtree.com/png-clipart/20240903/original/pngtree-saturn-planet-of-the-solar-system-png-image_15928485.png ");
+            background-size: contain;
+            animation: rotating 16s linear 0s infinite normal;
+        }
+        .uranus{
+            height: 45px;
+            width:45px;
+            /* border: 2px solid rgb(209, 115, 189); */
+            border-radius: 50%;
+            position: relative;
+             top:70%;
+            left: 10px;
+            background-image: url(" https://images.rawpixel.com/image_png_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTExL3Jhd3BpeGVsX29mZmljZV8zM18yZF9zdHlsZV9waG90b19vZl91cmFudXNfcGxhbmV0X2lzb2xhdGVkX29uX19mM2M4OTY0MS1jYTFkLTQ5ZWItOTQ1Zi01YWU1NWIwN2Q3MWYucG5n.png");
+            background-size: cover;
+            animation: rotating 18s linear 0s infinite normal;
+        }
+        .neptune{
+            height: 45px;
+            width:45px;
+            /* border: 2px solid rgb(209, 209, 115); */
+            border-radius: 50%;
+            position: relative;
+            top:75%;
+            left: 40px;
+            background-image: url("https://png.pngtree.com/png-clipart/20240416/original/pngtree-beautiful-planet-neptune-png-image_14861431.png");
+
+/* background-image: url("https://img.freepik.com/premium-psd/neptune-planet-isolated-transparent-background_879541-685.jpg ");  */
+            background-size: cover;
+            animation: rotating 20s linear 0s infinite normal;
+        }
+       
+        @keyframes rotating {
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+         </style>
+</head>
+
+<body>
+    <div class="ssystem">
+        <div class="sun">
+            <!-- <img src="https://static.vecteezy.com/system/resources/thumbnails/020/922/021/small_2x/isolated-realistic-sun-illustration-png.png " alt="sun"> -->
+        </div>
+        <div class="orbit1">
+            <div class="mercury"></div>
+        </div>
+       <div class="orbit2">
+            <div class="venus"></div>
+       </div>
+       <div class="orbit3">
+            <div class="earth"></div>
+       </div>
+       <div class="orbit4">
+            <div class="mars"></div>
+       </div>
+       <div class="orbit5">
+            <div class="jupiter"></div>
+       </div>
+       <div class="orbit6">
+            <div class="saturn"></div>
+       </div>
+       <div class="orbit7">
+            <div class="uranus"></div>
+       </div>
+        <div class="orbit8">
+            <div class="neptune"></div>
+       </div>
+    </div>
+       
+</body>
+</html>
